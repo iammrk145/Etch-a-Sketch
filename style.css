@@ -1,0 +1,13 @@
+#container{
+    display: flex;
+    width: 500px;
+    flex-wrap: wrap;
+}
+
+#container div{
+    width: 31.25px;
+    height: 31.25px;
+    background-color: lightgray;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
