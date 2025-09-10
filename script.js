@@ -5,6 +5,7 @@ const gridBtn = document.querySelector("#gridbtn");
 const blackBtn = document.querySelector("#blackbtn");
 const rgbBtn = document.querySelector("#rgbbtn");
 const darkBtn = document.querySelector("#darkbtn");
+const resetBtn = document.querySelector('#reset');
 
 let currentColor = "black";
 let darken = false;
@@ -31,6 +32,7 @@ function createGrid(size) {
         }
       } else if (currentColor === "black") {
         gridDiv.style.backgroundColor = "black";
+        gridDiv.style.opacity = "1";
       } else if (currentColor === "rgb" && darken) {
         let opacity = parseFloat(gridDiv.dataset.opacity);
         if (opacity < 1) {
@@ -47,24 +49,35 @@ function createGrid(size) {
         const g = Math.floor(Math.random() * 256); /*  */
         const b = Math.floor(Math.random() * 256);
         gridDiv.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
+        gridDiv.style.opacity = "1";
       }
     });
   }
 }
-
-createGrid(16);
+let currentSize = 16;
+createGrid(currentSize);
 
 gridBtn.addEventListener("click", () => {
   let input = Number(prompt("enter grid size : e.g. 16 for 16x16, max is 100"));
-  let newGrid = input;
-  if (newGrid < 1 || newGrid > 100 || newGrid === "" || isNaN(newGrid)) {
+  
+  if (input < 1 || input > 100 || input === "" || isNaN(input)) {
     alert("please enter a number between 1 and 100");
     return;
   }
-
-  createGrid(newGrid);
+  currentSize = input;
+  createGrid(currentSize);
 });
 
 blackBtn.addEventListener("click", () => (currentColor = "black"));
 rgbBtn.addEventListener("click", () => (currentColor = "rgb"));
 darkBtn.addEventListener("click", () => (darken = !darken));
+
+
+resetBtn.addEventListener('click', () => {
+    const allSquare = container.querySelectorAll('div');
+    allSquare.forEach(square => {
+        square.style.background = "";
+        square.style.opacity = "1";
+    })
+    darken = false;
+});
