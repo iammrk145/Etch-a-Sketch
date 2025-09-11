@@ -1,68 +1,66 @@
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #f72585 0%, #9d4edd 100%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    min-height: 100vh;
-    margin: 0;
-    padding: 40px 20px;
-    color: #333;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f72585 0%, #9d4edd 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 20px;
+  color: #333;
 }
 
 h1 {
-    font-size: 3rem;
-    color: #fff;
-    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
-    margin-bottom: 8px;
-    margin-top: -20px;
+  font-size: 3rem;
+  color: #fff;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+  margin-bottom: 8px;
+  margin-top: -20px;
 }
 
-
-#container{
-    display: flex;
-    width: 500px;
-    flex-wrap: wrap;
-    background-color: white;
+#container {
+  display: flex;
+  width: 500px;
+  flex-wrap: wrap;
+  background-color: white;
 }
 
-#container div{
-    width: 31.25px;
-    height: 31.25px;
-    background-color: #ffffff;
-    border: 0.2px solid #c0bcbc;
-    box-sizing: border-box;
+#container div {
+  width: 31.25px;
+  height: 31.25px;
+  background-color: #ffffff;
+  border: 0.2px solid #c0bcbc;
+  box-sizing: border-box;
 }
 
-
-.gridcontainer{
-    background-color: white;
-    padding: 20px;
-    background-color: #6a187c;    
+.gridcontainer {
+  background-color: white;
+  padding: 20px;
+  background-color: #6a187c;
 }
 
-.btncontainer{
-    display: flex;
-    gap: 10px;
+.btncontainer {
+  display: flex;
+  gap: 10px;
 }
 
-.btns{
-    color: rgb(13, 72, 53);
-    font-size: 20px;
-    font-weight: 600;
-    background-color : #70d6ff;
-    padding: 10px 20px;
-    margin-bottom: 20px;
-    border-radius: 150px;
-    transition: all 0.3s ease-in-out;
+.btns {
+  color: rgb(13, 72, 53);
+  font-size: 20px;
+  font-weight: 600;
+  background-color: #70d6ff;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  border-radius: 150px;
+  transition: all 0.3s ease-in-out;
 }
 
-.btns:hover{
-    background-color : #0ea3df;
-    transform: translateY(-3px);
+.btns:hover {
+  background-color: #0ea3df;
+  transform: translateY(-3px);
 }
 
-.btns:active{
-    transform: translateY(2px);
-    box-shadow: 0 3px #56c3f6;
+.btns:active {
+  transform: translateY(2px);
+  box-shadow: 0 3px #56c3f6;
 }
