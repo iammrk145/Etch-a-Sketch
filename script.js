@@ -76,7 +76,7 @@ darkBtn.addEventListener("click", () => (darken = !darken));
 resetBtn.addEventListener('click', () => {
     const allSquare = container.querySelectorAll('div');
     allSquare.forEach(square => {
-        square.style.background = "";
+        square.style.backgroundColor = "";
         square.style.opacity = "1";
     })
     darken = false;
